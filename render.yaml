@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: ai-du-doan-diem-thi
+    env: python
+    region: singapore
+    buildCommand: pip install -r requirements.txt
+    startCommand: ./start.sh
+    plan: free

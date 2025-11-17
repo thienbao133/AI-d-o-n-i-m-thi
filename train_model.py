@@ -4,7 +4,7 @@ from sklearn.model_selection import train_test_split
 from sklearn.ensemble import RandomForestRegressor
 import pickle
 
-# --- Tạo dataset 500 dòng với Hours > 10 và noise mô phỏng may mắn / áp lực ---
+# Tạo dataset 500 dòng với Hours > 10 và noise để mô phỏng may mắn / áp lực
 np.random.seed(42)
 n_samples = 500
 
@@ -13,7 +13,6 @@ hours = np.random.uniform(0, 20, n_samples)
 classwork = np.random.uniform(0, 10, n_samples)
 homework = np.random.uniform(0, 10, n_samples)
 
-# Tạo điểm Score dựa trên trọng số và noise
 # Giả lập: 30% Hours + 40% Classwork + 30% Homework + noise
 noise = np.random.normal(0, 1.5, n_samples)  # ±1.5 điểm
 score = 0.3*hours + 0.4*classwork + 0.3*homework + noise
